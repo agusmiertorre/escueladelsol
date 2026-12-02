@@ -831,7 +831,12 @@ textarea.form-control { height: 90px; resize: vertical; }
   /* En celular: 3 columnas para que las galerías queden parejas (9 y 12 fotos) */
   #trici-2026 .gallery-grid,
   #biblioteca-biro .gallery-grid,
-  #museo-hombre .gallery-grid { grid-template-columns: repeat(3, 1fr) !important; gap: 8px; }
+  #museo-hombre .gallery-grid,
+  #audicion-cuentos .gallery-grid,
+  #eal .gallery-grid,
+  #ecoparque .gallery-grid,
+  #museo-cajas .gallery-grid,
+  #jornada-matematica .gallery-grid { grid-template-columns: repeat(3, 1fr) !important; gap: 8px; }
   #trici-2026 .gallery-grid { flex-basis: 100% !important; }
   .preguntas-img  { margin-bottom: -25px !important; }
   .preguntas-text { line-height: 1.4 !important; margin-top: 0 !important; }

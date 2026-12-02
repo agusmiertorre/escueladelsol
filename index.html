@@ -203,26 +203,26 @@
   <div class="popup-caja">
     <button type="button" class="popup-cerrar" aria-label="Cerrar">&times;</button>
     <div class="popup-fotos" aria-hidden="true">
-      <img src="images/trici-2.jpg" alt="">
-      <img src="images/campamento-1.jpg" alt="">
-      <img src="images/biblioteca-biro-1.jpg" alt="">
+      <img src="images/matematica-sala4-9.jpg" alt="">
+      <img src="images/matematica-sala4-6.jpg" alt="">
+      <img src="images/matematica-sala4-7.jpg" alt="">
     </div>
-    <h2 id="popup-act-titulo">¡Mirá todo lo que vivimos este año!</h2>
-    <p>Campamentos, la Trici, visitas a museos y bibliotecas, talleres y mucho más. Te invitamos a recorrer las actividades 2026 de nuestros chicos y chicas.</p>
-    <a href="actividades-2026.html" class="popup-boton">Ver Actividades 2026 →</a>
+    <h2 id="popup-act-titulo">¡Nuevo! Jornada de matemática en Sala de 4</h2>
+    <p>Dados, cartas, recorridos y números: chicos, chicas y familias jugaron juntos para cerrar el proyecto de Matemática. ¡Mirá cómo lo vivimos!</p>
+    <a href="actividades-2026.html#jornada-matematica" class="popup-boton">Ver la actividad →</a>
     <button type="button" class="popup-luego">Ahora no</button>
   </div>
 </div>
 <script>
 (function(){
   var pop=document.getElementById('popup-act'); if(!pop) return;
-  var visto=false; try { visto=sessionStorage.getItem('popupAct2026')==='1'; } catch(e) {}
+  var visto=false; try { visto=sessionStorage.getItem('popupMate2026')==='1'; } catch(e) {}
   if(visto) return;
-  function cerrar(){ pop.classList.remove('abierto'); try { sessionStorage.setItem('popupAct2026','1'); } catch(e) {} document.removeEventListener('keydown',tecla); }
+  function cerrar(){ pop.classList.remove('abierto'); try { sessionStorage.setItem('popupMate2026','1'); } catch(e) {} document.removeEventListener('keydown',tecla); }
   function tecla(e){ if(e.key==='Escape') cerrar(); }
   pop.querySelector('.popup-cerrar').addEventListener('click',cerrar);
   pop.querySelector('.popup-luego').addEventListener('click',cerrar);
-  pop.querySelector('.popup-boton').addEventListener('click',function(){ try { sessionStorage.setItem('popupAct2026','1'); } catch(e) {} });
+  pop.querySelector('.popup-boton').addEventListener('click',function(){ try { sessionStorage.setItem('popupMate2026','1'); } catch(e) {} });
   pop.addEventListener('click',function(e){ if(e.target===pop) cerrar(); });
   setTimeout(function(){ pop.classList.add('abierto'); document.addEventListener('keydown',tecla); pop.querySelector('.popup-boton').focus(); },1200);
 })();
