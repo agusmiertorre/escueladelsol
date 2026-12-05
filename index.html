@@ -203,26 +203,26 @@
   <div class="popup-caja">
     <button type="button" class="popup-cerrar" aria-label="Cerrar">&times;</button>
     <div class="popup-fotos" aria-hidden="true">
-      <img src="images/matematica-sala4-9.jpg" alt="">
-      <img src="images/matematica-sala4-6.jpg" alt="">
-      <img src="images/matematica-sala4-7.jpg" alt="">
+      <img src="images/pasaje-primaria-9.jpg" alt="">
+      <img src="images/pasaje-primaria-6.jpg" alt="">
+      <img src="images/pasaje-primaria-11.jpg" alt="">
     </div>
-    <h2 id="popup-act-titulo">¡Nuevo! Jornada de matemática en Sala de 4</h2>
-    <p>Dados, cartas, recorridos y números: chicos, chicas y familias jugaron juntos para cerrar el proyecto de Matemática. ¡Mirá cómo lo vivimos!</p>
-    <a href="actividades-2026.html#jornada-matematica" class="popup-boton">Ver la actividad →</a>
+    <h2 id="popup-act-titulo">¡Nuevo! Sala de 5 visita Primer grado</h2>
+    <p>Cuadernos, preguntas y una clase de Educación Física en el club Montañés: así se preparan los chicos y chicas de Sala de 5 para el gran paso a Primaria.</p>
+    <a href="actividades-2026.html#pasaje-primaria" class="popup-boton">Ver la actividad →</a>
     <button type="button" class="popup-luego">Ahora no</button>
   </div>
 </div>
 <script>
 (function(){
   var pop=document.getElementById('popup-act'); if(!pop) return;
-  var visto=false; try { visto=sessionStorage.getItem('popupMate2026')==='1'; } catch(e) {}
+  var visto=false; try { visto=sessionStorage.getItem('popupPasaje2026')==='1'; } catch(e) {}
   if(visto) return;
-  function cerrar(){ pop.classList.remove('abierto'); try { sessionStorage.setItem('popupMate2026','1'); } catch(e) {} document.removeEventListener('keydown',tecla); }
+  function cerrar(){ pop.classList.remove('abierto'); try { sessionStorage.setItem('popupPasaje2026','1'); } catch(e) {} document.removeEventListener('keydown',tecla); }
   function tecla(e){ if(e.key==='Escape') cerrar(); }
   pop.querySelector('.popup-cerrar').addEventListener('click',cerrar);
   pop.querySelector('.popup-luego').addEventListener('click',cerrar);
-  pop.querySelector('.popup-boton').addEventListener('click',function(){ try { sessionStorage.setItem('popupMate2026','1'); } catch(e) {} });
+  pop.querySelector('.popup-boton').addEventListener('click',function(){ try { sessionStorage.setItem('popupPasaje2026','1'); } catch(e) {} });
   pop.addEventListener('click',function(e){ if(e.target===pop) cerrar(); });
   setTimeout(function(){ pop.classList.add('abierto'); document.addEventListener('keydown',tecla); pop.querySelector('.popup-boton').focus(); },1200);
 })();
