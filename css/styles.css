@@ -607,6 +607,7 @@ textarea.form-control { height: 90px; resize: vertical; }
 .gallery-grid-tall img { aspect-ratio: 10/11; }
 #lectura .gallery-grid img { aspect-ratio: 3/4; }
 #talleres-optativos .gallery-grid img { aspect-ratio: 2/3; }
+#despedida-jardin .gallery-grid img { aspect-ratio: 3/4; }
 .pasaje-videos .pasaje-video { height:280px; flex:0 0 auto; }
 .pasaje-videos .pasaje-video.h { width:498px; }
 .pasaje-videos .pasaje-video.v { width:158px; }
@@ -809,6 +810,7 @@ textarea.form-control { height: 90px; resize: vertical; }
 }
 
 @media (max-width: 600px) {
+  #despedida-jardin .gallery-grid img { aspect-ratio: 1/1; }
   .site-banner { font-size: 0.9rem; padding: 14px 16px; }
   .sec-title   { font-size: 1.45rem !important; }
   .page-header h1 { font-size: 1.6rem; }
